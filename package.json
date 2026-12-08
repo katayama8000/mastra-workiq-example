@@ -1,0 +1,23 @@
+{
+  "name": "mastra-workiq-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "tools": "node src/main.ts",
+    "check": "tsc --noEmit",
+    "test": "node src/main.ts --mock"
+  },
+  "dependencies": {
+    "@mastra/mcp": "2.12.0",
+    "@microsoft/workiq": "1.0.1"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}
